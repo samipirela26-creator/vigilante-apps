@@ -1,32 +1,24 @@
 {
  "apps": {
   "Matrimonio": {
-   "arriba": false,
+   "arriba": true,
    "lenta": false,
-   "seg": null,
-   "caida_desde": 1795899028.3995464,
-   "recordado": 1795899028.3995464
+   "seg": 0.3
   },
   "Pizza": {
-   "arriba": false,
+   "arriba": true,
    "lenta": false,
-   "seg": null,
-   "caida_desde": 1795899028.3995464,
-   "recordado": 1795899028.3995464
+   "seg": 0.2
   },
   "AsistApp": {
-   "arriba": false,
+   "arriba": true,
    "lenta": false,
-   "seg": null,
-   "caida_desde": 1795899028.3995464,
-   "recordado": 1795899028.3995464
+   "seg": 0.2
   },
   "Sistema Escolar": {
-   "arriba": false,
+   "arriba": true,
    "lenta": false,
-   "seg": null,
-   "caida_desde": 1795899028.3995464,
-   "recordado": 1795899028.3995464
+   "seg": 0.1
   },
   "Airtek": {
    "arriba": true,
@@ -36,7 +28,7 @@
   "Mi Carro": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.0
+   "seg": 0.1
   },
   "SaaS": {
    "arriba": true,
@@ -51,7 +43,7 @@
   "Kamilux": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.0
+   "seg": 0.2
   },
   "Nuestra Lista": {
    "arriba": true,
