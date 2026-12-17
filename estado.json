@@ -3,12 +3,12 @@
   "Matrimonio": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.3
+   "seg": 0.5
   },
   "Pizza": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.1
+   "seg": 0.2
   },
   "AsistApp": {
    "arriba": true,
@@ -51,9 +51,9 @@
    "seg": 0.1
   }
  },
- "ultimo_diario": "2026-12-16",
+ "ultimo_diario": "2026-12-17",
  "dominios": {
-  "26092003.xyz": 232,
-  "pizza4estaciones.com": 245
+  "26092003.xyz": 230,
+  "pizza4estaciones.com": 244
  }
 }
