@@ -16,7 +16,6 @@ APPS = [
     ("Matrimonio", "https://boda.26092003.xyz"),
     ("Pizza", "https://pizza4estaciones.com"),
     ("AsistApp", "https://asistencia.26092003.xyz"),
-    ("Sistema Escolar", "https://escuela.26092003.xyz"),
     ("Airtek", "https://samipirela26-creator.github.io/airtek-evaluaciones/"),
     ("Mi Carro", "https://mi-carro-sanuel.web.app"),
     ("SaaS", "https://miapp-saas-sanuel.web.app"),
