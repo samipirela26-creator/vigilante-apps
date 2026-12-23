@@ -13,7 +13,7 @@
   "AsistApp": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.4
+   "seg": 0.3
   },
   "Sistema Escolar": {
    "arriba": false,
@@ -25,7 +25,7 @@
   "Airtek": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.2
+   "seg": 0.0
   },
   "Mi Carro": {
    "arriba": true,
@@ -53,9 +53,9 @@
    "seg": 0.1
   }
  },
- "ultimo_diario": "2026-12-22",
+ "ultimo_diario": "2026-12-23",
  "dominios": {
-  "26092003.xyz": 225,
-  "pizza4estaciones.com": 239
+  "26092003.xyz": 224,
+  "pizza4estaciones.com": 238
  }
 }
