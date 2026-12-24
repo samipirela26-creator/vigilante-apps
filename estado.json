@@ -3,7 +3,7 @@
   "Matrimonio": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.5
+   "seg": 0.6
   },
   "Pizza": {
    "arriba": true,
@@ -25,7 +25,7 @@
   "Airtek": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.7
+   "seg": 0.1
   },
   "Mi Carro": {
    "arriba": true,
