@@ -3,17 +3,17 @@
   "Matrimonio": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.2
+   "seg": 0.5
   },
   "Pizza": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.2
+   "seg": 0.3
   },
   "AsistApp": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.2
+   "seg": 0.3
   },
   "Sistema Escolar": {
    "arriba": false,
@@ -30,7 +30,7 @@
   "Mi Carro": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.1
+   "seg": 0.0
   },
   "SaaS": {
    "arriba": true,
@@ -40,12 +40,12 @@
   "Mis Detallitos": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.1
+   "seg": 0.0
   },
   "Kamilux": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.1
+   "seg": 0.0
   },
   "Nuestra Lista": {
    "arriba": true,
@@ -53,9 +53,9 @@
    "seg": 0.1
   }
  },
- "ultimo_diario": "2026-12-26",
+ "ultimo_diario": "2026-12-27",
  "dominios": {
   "26092003.xyz": 221,
-  "pizza4estaciones.com": 235
+  "pizza4estaciones.com": 234
  }
 }
