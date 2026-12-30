@@ -22,9 +22,10 @@ APPS = [
     ("Mis Detallitos", "https://mis-detallitos.web.app"),
     ("Kamilux", "https://kamilux-store.web.app"),
     ("Nuestra Lista", "https://nuestra-lista-32720.web.app"),
+    ("Karly Arquitecta", "https://nkarq.com"),
 ]
 # Dominios propios a los que vigilar el vencimiento (los .web.app/github.io no)
-DOMINIOS = ["26092003.xyz", "pizza4estaciones.com"]
+DOMINIOS = ["26092003.xyz", "pizza4estaciones.com", "nkarq.com"]
 # Si la pagina contiene alguno de estos textos, se considera caida
 TEXTOS_MALOS = ["Site Not Found", "Bad Gateway", "Service Unavailable",
                 "Application error", "There isn't a GitHub Pages site here"]
