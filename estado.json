@@ -3,12 +3,12 @@
   "Matrimonio": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.3
+   "seg": 0.4
   },
   "Pizza": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.2
+   "seg": 0.3
   },
   "AsistApp": {
    "arriba": true,
@@ -55,7 +55,7 @@
   "Karly Arquitecta": {
    "arriba": true,
    "lenta": false,
-   "seg": 0.2
+   "seg": 0.3
   }
  },
  "ultimo_diario": "2026-12-31",
